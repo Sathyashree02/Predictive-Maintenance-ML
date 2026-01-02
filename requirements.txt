@@ -1,0 +1,15 @@
+# Core libraries
+pandas>=2.0
+numpy>=1.24
+scikit-learn>=1.2
+joblib>=1.5
+
+# Visualization
+matplotlib>=3.7
+seaborn>=0.12
+
+# Dashboard
+streamlit>=1.25
+
+# Imbalanced data handling
+imbalanced-learn>=1.12
